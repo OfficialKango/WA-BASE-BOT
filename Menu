@@ -1,0 +1,21 @@
+╔═══════════════════╗ 🤖 INFINITY BOT
+Version: 1.0.0
+by Infinity Team ╚═══════════════════╝
+
+📜 Available Commands
+
+╔═══════════════════╗ 🌐 General Commands: ║ ➤ .help / .menu ║ ➤ .ping ║ ➤ .alive ║ ➤ .tts <text> ║ ➤ .owner ║ ➤ .joke ║ ➤ .quote ║ ➤ .fact ║ ➤ .weather <city> ║ ➤ .news ║ ➤ .lyrics <song> ║ ➤ .8ball <question> ║ ➤ .groupinfo ║ ➤ .admins ║ ➤ .trt <text> <lang> ║ ➤ .ss <link> ╚═══════════════════╝
+
+╔═══════════════════╗ 👮‍♂️ Admin Commands: ║ ➤ .ban @user ║ ➤ .kick @user ║ ➤ .promote @user ║ ➤ .demote @user ║ ➤ .mute <minutes> ║ ➤ .unmute ║ ➤ .warn @user ║ ➤ .warnings @user ║ ➤ .clear ║ ➤ .tagall ║ ➤ .hidetag <msg> ║ ➤ .antilink <on/off> ║ ➤ .welcome <on/off> ║ ➤ .goodbye <on/off> ║ ➤ .setgname <name> ║ ➤ .setgdesc <desc> ╚═══════════════════╝
+
+╔═══════════════════╗ 🔒 Owner Commands: ║ ➤ .mode <public/private> ║ ➤ .update ║ ➤ .settings ║ ➤ .clearsession ║ ➤ .setpp ║ ➤ .autoread <on/off> ║ ➤ .anticall <on/off> ╚═══════════════════╝
+
+╔═══════════════════╗ 🎨 Sticker / Image: ║ ➤ .sticker ║ ➤ .take <packname> ║ ➤ .emojimix 😎+🔥 ║ ➤ .removebg ║ ➤ .blur ║ ➤ .crop ╚═══════════════════╝
+
+╔═══════════════════╗ 🎮 Games: ║ ➤ .tictactoe @user ║ ➤ .hangman ║ ➤ .trivia ║ ➤ .truth ║ ➤ .dare ╚═══════════════════╝
+
+╔═══════════════════╗ 🤖 AI Commands: ║ ➤ .gpt <question> ║ ➤ .imagine <prompt> ║ ➤ .chatbot <on/off> ╚═══════════════════╝
+
+╔═══════════════════╗ 📥 Downloader: ║ ➤ .play <song> ║ ➤ .song <song> ║ ➤ .ytmp4 <link> ║ ➤ .instagram <link> ║ ➤ .tiktok <link> ╚═══════════════════╝
+
+╔═══════════════════╗ 🎯 Fun: ║ ➤ .compliment @user ║ ➤ .insult @user ║ ➤ .flirt ║ ➤ .ship @user ║ ➤ .character @user ╚═══════════════════
